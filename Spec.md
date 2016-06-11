@@ -19,5 +19,5 @@ Using the media player box, users can
 
 We'll post some more details designs in the future.  For now, these wire frames will have to do:
 
-![](http://s33.postimg.org/j0ft5dn33/New_Mockup_1.png)
-![](http://s33.postimg.org/wjiv5uwwv/New_Mockup_1_Mobile.png)
+![](http://s33.postimg.org/6uvr363of/New_Mockup_1.png)
+![](http://s33.postimg.org/9bp4rgu1r/New_Mockup_1_Mobile.png)
