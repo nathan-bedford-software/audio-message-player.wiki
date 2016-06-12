@@ -5,6 +5,7 @@
 * jQuery
 * HTML5 audio
 * JSON
+* Bootstrap 3
 
 # API
 * PHP
@@ -13,3 +14,4 @@
 # Other
 * git
 * github
+
